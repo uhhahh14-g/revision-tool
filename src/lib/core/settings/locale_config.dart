@@ -3,6 +3,7 @@ import '../../i18n/generated/strings.g.dart';
 final class LocaleConfig._() {
   static const languageNames = {
     'en': 'English',
+    'ko': '한국어',
     'ptBr': 'Portuguese (Brazil)',
     'ptPt': 'Portuguese (Portugal)',
     'zhCn': 'Chinese (Simplified)',
